@@ -1,0 +1,27 @@
+# Environment and API Keys
+.env
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.so
+.pytest_cache/
+.coverage
+
+# System files
+.DS_Store
+Thumbs.db
+
+# Application files
+custom_tests.json
+*.log
+
+# Build artifacts
+build/
+dist/
+*.egg-info/

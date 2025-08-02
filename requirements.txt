@@ -1,0 +1,22 @@
+# Core dependencies
+streamlit>=1.28.0
+pandas>=2.0.0
+numpy>=1.24.0
+python-dotenv>=1.0.0
+pyyaml>=6.0.0
+
+# AI API clients
+openai>=1.0.0
+anthropic>=0.7.0
+groq>=0.4.0
+google-generativeai>=0.3.0
+
+# Visualization
+plotly>=5.17.0
+
+# Optional - install separately if needed
+# transformers>=4.35.0
+# torch>=2.0.0
+# scikit-learn>=1.3.0
+# datasets>=2.14.0
+# jsonschema>=4.19.0

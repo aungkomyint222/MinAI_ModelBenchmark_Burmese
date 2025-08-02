@@ -1,0 +1,52 @@
+models:
+  anthropic:
+    claude-3-haiku:
+      endpoint: https://api.anthropic.com/v1/messages
+      max_tokens: 1000
+    claude-3-sonnet:
+      endpoint: https://api.anthropic.com/v1/messages
+      max_tokens: 1000
+  google:
+    gemini-2.5-flash:
+      endpoint: default
+      max_tokens: 1000
+    gemini-2.5-pro:
+      endpoint: default
+      max_tokens: 1000
+    gemini-pro:
+      endpoint: generativeai
+      max_tokens: 1000
+  groq:
+    gemma2-9b-it:
+      endpoint: default
+      max_tokens: 1000
+    llama3-8b-8192:
+      endpoint: https://api.groq.com/openai/v1/chat/completions
+      max_tokens: 1000
+    meta-llama/llama-4-scout-17b-16e-instruct:
+      endpoint: default
+      max_tokens: 1000
+    mixtral-8x7b-32768:
+      endpoint: https://api.groq.com/openai/v1/chat/completions
+      max_tokens: 1000
+    moonshotai/kimi-k2-instruct:
+      endpoint: default
+      max_tokens: 1000
+  openai:
+    gpt-4o:
+      endpoint: https://api.openai.com/v1/chat/completions
+      max_tokens: 1000
+    gpt-4o-mini:
+      endpoint: https://api.openai.com/v1/chat/completions
+      max_tokens: 1000
+scoring:
+  accuracy: 0.4
+  cultural_relevance: 0.3
+  fluency: 0.3
+test_categories:
+- grammar
+- translation
+- sentiment
+- text_generation
+- comprehension
+- cultural_context
